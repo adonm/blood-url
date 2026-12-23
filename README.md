@@ -1,3 +1,5 @@
+> **Archived:** Blood's standard library (`std.url`) already provides a WHATWG URL parser with SIMD fast path and UTS #46 IDNA (`0.0.19`, with the remaining 21/987 WPT IDNA mapping cases fixed in `anomalyco/blood#805` for `0.0.20`). Use `std.url` directly instead of this package.
+
 # blood-url
 
 Pure-Blood (`caps: []`) **WHATWG URL Standard** parser, UTS #46 / RFC 3492 Punycode IDNA host encoder, IPv4/IPv6 canonicalizer, origin serializer, percent-encoder/decoder, and relative URL resolver (`namespace url`).
