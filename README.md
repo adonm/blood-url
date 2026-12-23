@@ -10,7 +10,7 @@ Pure-Blood (`caps: []`) **WHATWG URL Standard** parser, UTS #46 / RFC 3492 Punyc
 Add `url` directly with `blood pkg add`:
 
 ```sh
-blood pkg add github:adonm/blood-url@v0.1.0
+blood pkg add --name url github:adonm/blood-url@v0.1.0
 ```
 
 Or add it to your `package.blood` manifest and run `blood pkg lock`:
