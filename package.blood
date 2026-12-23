@@ -1,0 +1,8 @@
+/// `url`: pure-Blood WHATWG URL Standard parser, UTS #46 / RFC 3492 Punycode IDNA host
+/// encoder, IPv4/IPv6 canonicalizer, origin serializer, percent-encoder/decoder, and
+/// relative URL resolver. Zero `unsafe`, zero FFI, `caps: []`.
+Package {
+    name: "url"
+    version: "0.1.0"
+    caps: []
+}
